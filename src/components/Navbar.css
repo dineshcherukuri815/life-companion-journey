@@ -1,0 +1,81 @@
+.navbar {
+  background: white;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #667eea;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo-icon {
+  font-size: 1.8rem;
+}
+
+.nav-journey {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: #64748b;
+  padding: 0.5rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.nav-step:hover {
+  color: #667eea;
+  background: #f8fafc;
+}
+
+.nav-step.active {
+  color: #667eea;
+  background: #f0f4ff;
+}
+
+.step-emoji {
+  font-size: 1.5rem;
+  margin-bottom: 0.3rem;
+}
+
+.step-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .nav-container {
+    padding: 1rem;
+  }
+  
+  .nav-journey {
+    gap: 1rem;
+  }
+  
+  .step-label {
+    display: none;
+  }
+}
